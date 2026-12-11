@@ -16,4 +16,4 @@
 <li>CSS3 (CSS Grid)</li>
 </ul>
 
-<img src = "C:\Users\ABC\OneDrive\Pictures\Screenshots\Screenshot 2026-12-10 160630.png" alt = "Image-grid-layout"/ >
+<img width="807" height="540" alt="Screenshot 2026-12-10 160630" src="https://github.com/user-attachments/assets/b0112e3f-11b8-4968-8f31-db21980b72e9" />
