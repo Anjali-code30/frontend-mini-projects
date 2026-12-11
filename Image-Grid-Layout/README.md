@@ -16,4 +16,6 @@
 <li>CSS3 (CSS Grid)</li>
 </ul>
 
+project link - https://github.com/Anjali-code30/frontend-mini-projects/tree/08dcdb4f18aa835ac6c5c5ab83ea73e2d39e8230/Image-Grid-Layout
+
 <img width="807" height="540" alt="Screenshot 2026-12-10 160630" src="https://github.com/user-attachments/assets/b0112e3f-11b8-4968-8f31-db21980b72e9" />
