@@ -15,7 +15,7 @@
 
 <h2>How to Use</h2>
 <ul>
-  <li>Dowload the file in your System.</li>
+  <li>Download the index.html , style.css file in your System.</li>
   <li>Then , open in browser to see it.</li>
 </ul>
 
