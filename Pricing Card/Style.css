@@ -22,6 +22,9 @@ align-items: center;
     padding: 10px;
     transition: transform 1s ease;
 }
+.card-two{
+    position: relative;
+}
 .heading{
     justify-self: center;
     padding-top: 10px;
@@ -105,5 +108,27 @@ button{
     }
 }
 
+.popular{
+    border: 2px solid black;
+    height: 40px;
+    width: 180px;
+    text-align: center;
+    border-radius:20px ;
+    background-color: red;
+    color: antiquewhite;
+    padding-top: 10px;
+    position: absolute;
+    top: -20px;
+    left: 35px;
+}
 
+@media screen and (width < 450px){
+    .container{
+    display: grid;
+    grid-template-columns: repeat(1, 250px);
+    gap: 20px
+}
 
+   
+
+}
